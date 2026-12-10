@@ -10,7 +10,7 @@ python-dotenv>=1.2.4
 tenacity>=9.2.1
 
 # Generation providers
-openai>=3.60.0
+openai>=3.65.0
 google-generativeai>=0.8.6
 
 # Terminal output
