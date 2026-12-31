@@ -6,7 +6,7 @@ numpy>=2.4.6
 # HTTP and configuration
 requests>=2.34.2
 httpx>=0.29.0
-python-dotenv>=1.2.4
+python-dotenv>=1.2.5
 tenacity>=9.2.1
 
 # Generation providers
